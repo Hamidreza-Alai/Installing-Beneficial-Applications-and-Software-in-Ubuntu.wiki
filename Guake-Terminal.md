@@ -1,0 +1,2 @@
+# Guake Terminal
+
