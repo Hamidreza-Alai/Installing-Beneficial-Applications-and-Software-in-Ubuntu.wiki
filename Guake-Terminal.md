@@ -4,4 +4,4 @@
 
 `sudo apt install guake`
 
-After installation, one should call Guake in a terminal to open it. In order to  
+After installation, one should call Guake in a terminal to open it (using F12 button). Just add the Guake in the startup programs with the command "guake" to enable it automatically after each time entering Ubuntu.
